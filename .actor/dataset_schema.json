@@ -1,0 +1,102 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "works": {
+      "title": "Research works",
+      "transformation": {
+        "fields": [
+          "openAlexId",
+          "doi",
+          "title",
+          "publicationDate",
+          "publicationYear",
+          "type",
+          "citedByCount",
+          "isOpenAccess",
+          "oaStatus",
+          "openAccessPdfUrl",
+          "landingPageUrl",
+          "venueName",
+          "authors",
+          "topics",
+          "funders",
+          "abstract",
+          "referencedWorksCount"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "openAlexId": {
+            "label": "Open alex id",
+            "format": "link"
+          },
+          "doi": {
+            "label": "Doi",
+            "format": "link"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "publicationDate": {
+            "label": "Publication date",
+            "format": "text"
+          },
+          "publicationYear": {
+            "label": "Publication year",
+            "format": "text"
+          },
+          "type": {
+            "label": "Type",
+            "format": "text"
+          },
+          "citedByCount": {
+            "label": "Cited by count",
+            "format": "text"
+          },
+          "isOpenAccess": {
+            "label": "Is open access",
+            "format": "text"
+          },
+          "oaStatus": {
+            "label": "Oa status",
+            "format": "text"
+          },
+          "openAccessPdfUrl": {
+            "label": "Open access pdf url",
+            "format": "link"
+          },
+          "landingPageUrl": {
+            "label": "Landing page url",
+            "format": "link"
+          },
+          "venueName": {
+            "label": "Venue name",
+            "format": "text"
+          },
+          "authors": {
+            "label": "Authors",
+            "format": "text"
+          },
+          "topics": {
+            "label": "Topics",
+            "format": "text"
+          },
+          "funders": {
+            "label": "Funders",
+            "format": "text"
+          },
+          "abstract": {
+            "label": "Abstract",
+            "format": "text"
+          },
+          "referencedWorksCount": {
+            "label": "Referenced works count",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

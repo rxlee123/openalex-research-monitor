@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "openalex-research-monitor",
+  "title": "OpenAlex Research Paper, Citation & Funding Monitor",
+  "description": "Search OpenAlex for scholarly works by topic, date, citations, access and affiliation. Export author institutions, funders, citations, abstracts, DOI and open PDF links for research alerts and literature reviews.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

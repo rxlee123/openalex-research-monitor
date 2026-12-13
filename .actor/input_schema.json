@@ -1,0 +1,84 @@
+{
+  "title": "OpenAlex Research Paper, Citation & Funding Monitor",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "query": {
+      "title": "Search query",
+      "description": "Search title, abstract and indexed full text. Use double quotes for exact phrases.",
+      "type": "string",
+      "editor": "textfield",
+      "prefill": "large language model agents"
+    },
+    "publishedAfter": {
+      "title": "Published from",
+      "description": "Inclusive YYYY-MM-DD start date.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "publishedBefore": {
+      "title": "Published through",
+      "description": "Inclusive YYYY-MM-DD end date.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "openAccessOnly": {
+      "title": "Open access only",
+      "description": "Exclude closed works.",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": false
+    },
+    "minCitations": {
+      "title": "More citations than",
+      "description": "Strictly greater than this number; 0 excludes uncited works.",
+      "type": "integer",
+      "editor": "number",
+      "minimum": 0
+    },
+    "workTypes": {
+      "title": "Work types",
+      "description": "Match any of these OpenAlex types, e.g. article, preprint, review.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "institutionCountry": {
+      "title": "Institution country",
+      "description": "ISO alpha-2 code for at least one affiliated institution, e.g. US.",
+      "type": "string",
+      "editor": "textfield"
+    },
+    "sortBy": {
+      "title": "Sort by",
+      "description": "Sort descending. Relevance requires a search query.",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "cited_by_count:desc",
+        "publication_date:desc",
+        "relevance_score:desc"
+      ],
+      "default": "cited_by_count:desc"
+    },
+    "includeAbstract": {
+      "title": "Include abstracts",
+      "description": "Reconstruct text where OpenAlex provides word positions.",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxResults": {
+      "title": "Maximum works",
+      "description": "Maximum number of unique works per run.",
+      "type": "integer",
+      "editor": "number",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 25
+    }
+  },
+  "required": []
+}
