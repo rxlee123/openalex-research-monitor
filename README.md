@@ -49,3 +49,6 @@ Proposed Apify event: `work-found` at $0.003 per unique work per run ($3 per 1,0
 ## Development
 
 Use Python 3.12. Install `pip install -r requirements.txt pytest` in a virtual environment, then run `python -m pytest -q`. The tests mock network and billing. For a live local run, save the input JSON to `storage/key_value_stores/default/INPUT.json` and run `python -m main`.
+
+
+Project site: https://rxlee123.github.io/
