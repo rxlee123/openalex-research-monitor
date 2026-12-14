@@ -3,6 +3,9 @@
 **[Run Live on Apify Store](https://apify.com/rannyx/openalex-research-monitor)**
 
 [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
+
+Use the [Apify PPE cost calculator](https://rxlee123.github.io/tools/apify-ppe-roi-calculator.html) to estimate monthly fees from works per run and your schedule.
+
 Find scholarly works in [OpenAlex](https://openalex.org/) and export one dataset row per unique OpenAlex work. Use a scheduled Apify run for a reading list, a citation snapshot, or an n8n workflow that tracks institutional research. This Actor collects metadata, not PDF contents.
 
 ## Example: recent open access papers
