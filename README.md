@@ -2,6 +2,7 @@
 
 **[Run Live on Apify Store](https://apify.com/rannyx/openalex-research-monitor)**
 
+[apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
 Find scholarly works in [OpenAlex](https://openalex.org/) and export one dataset row per unique OpenAlex work. Use a scheduled Apify run for a reading list, a citation snapshot, or an n8n workflow that tracks institutional research. This Actor collects metadata, not PDF contents.
 
 ## Example: recent open access papers
@@ -54,6 +55,3 @@ Use Python 3.12. Install `pip install -r requirements.txt pytest` in a virtual e
 
 
 Project site: https://rxlee123.github.io/
-
-
-- Technical Gist #21: [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
