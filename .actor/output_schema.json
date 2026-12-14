@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Research works",
+  "properties": {
+    "works": {
+      "type": "string",
+      "title": "Matching research works",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
