@@ -1,5 +1,7 @@
 # OpenAlex Research Paper, Citation & Funding Monitor
 
+**[Run Live on Apify Store](https://apify.com/rannyx/openalex-research-monitor)**
+
 Find scholarly works in [OpenAlex](https://openalex.org/) and export one dataset row per unique OpenAlex work. Use a scheduled Apify run for a reading list, a citation snapshot, or an n8n workflow that tracks institutional research. This Actor collects metadata, not PDF contents.
 
 ## Example: recent open access papers
@@ -44,7 +46,7 @@ Each run is a fresh snapshot. Save `openAlexId` and `citedByCount` externally an
 
 Uses the [OpenAlex Works API](https://developers.openalex.org/) without a key, with a contact email. Anonymous requests share an IP-based allowance; email does not increase that allowance. Rate limits and server errors are retried up to four times; persistent errors fail the run. Cite original papers and check rights before reusing abstracts or linked material. The MIT license covers this software, not third-party content. Not affiliated with OpenAlex.
 
-Proposed Apify event: `work-found` at $0.003 per unique work per run ($3 per 1,000). The Actor charges events only under active pay-per-event pricing. Other runs skip event charging. Check the live platform listing for applicable prices and usage costs.
+Apify Store event: `work-found` at $0.003 per unique work per run ($3 per 1,000). The Actor charges events only under active pay-per-event pricing. Other runs skip event charging. Check the live platform listing for applicable prices and usage costs.
 
 ## Development
 
